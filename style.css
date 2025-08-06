@@ -1,0 +1,131 @@
+.main{
+    height: 100vh;
+    width: 100vw;
+    background: linear-gradient(to top, rgba(0,0,0,0.4)40%, rgba(0,0,0,0.4)40%),url('beach2.jpg');
+    background-position: center;
+    background-size: cover;
+
+}
+
+.logo{
+    color: white;
+    font-family: Arial;
+    font-size: 13pt;
+    font-weight: bold;
+    padding: 20px;
+    width: 100px;
+}
+.logo p {
+    animation: colorChange 3s infinite alternate;
+
+    
+    
+}
+
+@keyframes colorChange {
+  0% { background-color: red; }
+  50% { background-color: purple; }
+  100% { background-color: blue; }
+}
+
+.navbar ul{
+    
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    color: white;
+
+}
+
+.navbar ul li a{
+    color: white;
+    font-family: 'Times New Roman';
+    font-size: 11pt;
+    text-decoration: none;
+
+}
+
+.navbar .bookbtn{
+    top: 30px;
+    right: 30px;
+    position: absolute;
+    background: none;
+    color: white;
+    border-width: 2pt;
+    border-color: white;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: 0.3s ease-in-out;
+
+    
+}
+
+.navbar .bookbtn:hover{
+    color: white;
+    border-color: aqua;
+    background-color: rgb(24, 92, 227);
+
+}
+
+.content{
+    display: block;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    justify-items: center;
+    color: white;
+    font-family: 'Lucida Sans';
+    text-align: center;
+}
+
+.content p{
+    text-align: center;
+    font-size: 7pt;
+}
+
+.btn2{
+    font-size: 7pt;
+    font-family: 'Times New Roman';
+    background: none;
+    border-radius: 10px;
+    border-width: 0.5pt;
+    border-color: white;
+    color: white;
+    padding: 5px;
+    word-spacing: 5px;
+    justify-items: center;
+    margin-top: 20px;
+    
+}
+.content .buttons .btn3{
+    color: white;
+    background-color: rgb(5, 58, 118);
+    font-size: 9pt;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    margin: 10px;
+    transition: 0.5s ease;
+}
+
+.content .buttons .btn3:hover{
+    background-color: white;
+    color:rgb(5, 58, 118) ;
+}
+
+.content .buttons .btn4{
+    color: white;
+    background: none;
+    font-size: 9pt;
+    padding: 8px;
+    border-color: white;
+    border-radius: 5px;
+    margin: 10px;
+    transition: 0.7s ease;
+}
+
+.content .buttons .btn4:hover{
+    background-color: aqua;
+}
+
